@@ -19,7 +19,32 @@ ENTRY = (
 )
 
 
+# Source figures behind the numbers quoted in ENTRY. The checks below
+# re-derive every headline figure from these raw inputs, so a typo in
+# the prose fails loudly instead of shipping a wrong number.
+HIGH = 75_776          # Nov 8 high
+LOW = 41_334           # Dec 5 low
+DROP = HIGH - LOW      # 34,442
+RETRACE_50 = LOW + DROP // 2          # 50% retracement: 58,555
+RETRACE_382 = round(LOW + 0.382 * DROP)  # 38.2% retracement: 54,491
+CALL = 58_500          # Christmas Day call
+RANGE_LO, RANGE_HI = 55_000, 61_000
+
+
+def _self_check() -> None:
+    assert DROP == 34_442, f"drop {DROP} != 34,442"
+    assert RETRACE_50 == 58_555, f"50% retracement {RETRACE_50} != 58,555"
+    assert RETRACE_382 == 54_491, f"38.2% retracement {RETRACE_382} != 54,491"
+    assert RANGE_LO <= CALL <= RANGE_HI, "call outside its range"
+    assert RANGE_LO <= RETRACE_50 <= RANGE_HI, "retracement outside range"
+    assert CALL == round(RETRACE_50 / 500) * 500, "call is not the retracement rounded to $500"
+    assert "$58,555" in ENTRY and "$58,500" in ENTRY, "headline figures missing from entry text"
+    assert "$34,442" in ENTRY and "$41,334" in ENTRY, "source figures missing from entry text"
+    assert len(ENTRY) == 794, f"entry length {len(ENTRY)} != 794"
+
+
 def main() -> None:
+    _self_check()
     assert 1 <= len(ENTRY) <= 800, f"entry length {len(ENTRY)} out of range 1-800"
     assert ENTRY.strip(), "entry is blank"
     assert not ENTRY.endswith("\n"), "entry must not end with a newline"
