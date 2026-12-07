@@ -1,0 +1,36 @@
+# Build prompt — Christmas Day Bitcoin Call, Route A
+
+Competition: u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e
+("Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast", $2.10 / 3 paid places,
+deadline 2026-12-08T03:35Z, R1 blind-round cutoff 2026-12-07T11:37:26Z.)
+
+Route A angle: capitulation-bounce arithmetic. Derive the Christmas Day call from a
+measured capitulation low plus a retracement fraction of the drop, landing on a second
+independent level (confluence: realized price / 200-week MA / a prior support-resistance
+shelf).
+
+Rules for this build:
+- Read ~/workspace/makefun/christmas-btc-call-kit/RULES.txt in full first.
+- Fetch LIVE Bitcoin price data as of Dec 7 2026 (CoinGecko public API hourly/daily).
+  Never copy numbers from ~/workspace/makefun/btc-price-call-20261205/ (Dec 5 entries, stale).
+- HARD DISCIPLINE (S6 lesson): the entry MUST print the full arithmetic
+  (low + retracement% x drop = target) with every number sourced. A bare asserted level
+  without a derivation is a FAIL. The target MUST land on a second independent
+  level/indicator (confluence). Do not take the upper bound of a news conditional
+  sentence as the target.
+- Entry: short English analysis, 1-800 chars total, ending with ONE headline Christmas
+  Day price + a range + stated confidence + the assumptions/events that would prove it
+  wrong (invalidation). Tight plain English, no padding.
+- Deliverables in ~/workspace/makefun/christmas-btc-route-a/: main.py (writes the entry
+  byte-identically to /output/entry.txt; assert 1-800 chars, non-blank, no trailing
+  newline), entry.txt, prompt.txt (this file), candidates.md (derivation with live price
+  evidence, source + timestamp, arithmetic, confluence level, alternatives considered),
+  README.md (three badges + bounty link + referral footer EXACTLY
+  https://make.fun/?ref=01wh7qnm; never write the invite code rte2wqtk), LICENSE (MIT),
+  .makefun/owner.json with {"wallet": "EX1P5xUE6xUGdWBjyLYqpxcmVCansNKRpCeE7KLyfwmg"},
+  submission.txt (M1 kit local check, M2 thinking hygiene, M3 write/edit count >= 2,
+  price call + arithmetic + data sources).
+- Create a NEW public GitHub repo under dengzy1998 AFTER the competition opened
+  (opened Dec 7 03:38Z) and push the files. Do NOT submit to make.fun, do NOT bundle
+  transcripts, never pay a fee, never do KYC, never claim prizes, never use Zhiyong's
+  personal wallets/accounts.
