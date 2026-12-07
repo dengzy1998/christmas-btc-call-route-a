@@ -1,0 +1,53 @@
+# submission.txt — Route A (builder record; coordinator submits)
+
+Competition: u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e
+Repo: https://github.com/dengzy1998/christmas-btc-call-route-a
+Commit: d4ea8008bfb0e817768f9bcf1c0a54ff949f8c67
+Repo created: 2026-12-07T08:13:27Z (after opening 2026-12-07T03:38:39Z), PUBLIC.
+
+## M1 — kit local check
+Command (from kit dir):
+  node cli/makefun.mjs check --kit ~/workspace/makefun/christmas-btc-call-kit --repo ~/workspace/makefun/christmas-btc-route-a
+Run: 2026-12-07T08:13:38Z. Result: 4 passed, 1 failed, 14 skipped, 5 checked at submission.
+- PASS: competition_open (now between opening 2026-12-07T03:38:39Z and deadline 2026-12-08T03:35:00Z)
+- PASS: snapshot (7 files, 10,849 bytes, within caps)
+- PASS: license_osi (LICENSE declares SPDX MIT, OSI-approved)
+- PASS: entrypoint (main.py at root, python3.13 accepted)
+- SKIP: strategy_note (not asked), committed_secret (no --dotenv), and all transcript
+  checks (transcripts_present / thinking_*) — no transcripts supplied (coordinator bundles).
+- FAIL: transcripts_present — expected at builder stage; transcripts are the
+  coordinator's job at submit time. NOT bundled by this route.
+- At submission (site-side): repo_public (repo IS public), repo_owner (.makefun/owner.json
+  committed with wallet EX1P5xUE6xUGdWBjyLYqpxcmVCansNKRpCeE7KLyfwmg), repo_created_after_open
+  (created 08:13:27Z, after 03:38:39Z opening), commit_in_repo (d4ea8008 pushed to main),
+  duplicate_snapshot (own original work).
+- Note: kit copy is level 146, site at level 149 (per check output).
+
+## M2 — thinking hygiene
+- Fresh session started after the competition opened (Dec 7 03:38Z); build began ~08:11 UTC.
+- No entry text copied from anywhere: entry written fresh in this session from live data.
+- No numbers copied from ~/workspace/makefun/btc-price-call-20261205/ (not read).
+- Live data fetched fresh from CoinGecko API + web search (see candidates.md).
+
+## M3 — write/edit message count
+- Write/edit tool calls in this session: >= 2 (main.py, entry.txt, prompt.txt,
+  candidates.md, README.md, LICENSE, .makefun/owner.json, submission.txt = 8 writes).
+
+## Price call
+- Headline: $58,500 — range $55,000-$61,000 — confidence 55%.
+- Arithmetic: $41,334 (Dec 5 capitulation low, CoinGecko hourly) + 50% x $34,442
+  (drop from Nov 8 high $75,776) = $58,555 -> $58,500.
+- Confluence: $58,555 lands inside the $58.8k-$59.6k shelf (BTC consolidated Nov 22-Dec 3).
+- Range: lower 38.2% retracement $54,491 ~ $55,000; upper Dec 1 high $61,243 ~ $61,000.
+- Entry: 794 chars, no trailing newline; main.py output verified byte-identical to entry.txt.
+
+## Data sources (all Dec 7 2026)
+- CoinGecko public API (market_chart hourly/daily 7d/30d/90d; simple/price), fetched
+  2026-12-07 08:11 UTC: current $48,081 (+9.57% 24h), low $41,334 (Dec 5 13:00 UTC),
+  high $75,776 (Nov 8), shelf closes $58,818-$61,228 (Nov 22-Dec 3).
+- Web search Dec 7: Farside ETF flows (Nov -$6.2bn record; Dec -$1.38bn first 4 sessions),
+  CryptoQuant exchange inflows ~133,000 BTC (most since FTX), Glassnode $4bn realized
+  losses, CoinMarketCap liquidations ($283m shorts Dec 6), Fed decision Dec 9 2pm ET.
+
+## Status
+- Builder DONE. NOT submitted, NOT bundled. Coordinator submits (transcripts + signature).
